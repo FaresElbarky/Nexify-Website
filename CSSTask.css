@@ -1,0 +1,488 @@
+* {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+      }
+      .container {
+        padding: 0 250px 0 250px;
+      }
+      .NavBar {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+      }
+      .title {
+        display: flex;
+        font-size: 30px;
+        padding: 10px;
+        margin: 20px;
+      }
+      .title i {
+        margin-top: 5px;
+        padding-right: 10px;
+        font-size: 35px;
+        margin-right: 5px;
+        color: rgba(63, 3, 246, 0.87);
+      }
+      .Links {
+        padding: 10px;
+        margin: 10px;
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+      }
+      .Links a {
+        text-decoration: none;
+        color: gray;
+        padding: 20px;
+        font-size: 20px;
+      }
+      .Links a:hover {
+        text-decoration: underline;
+        color: rgba(63, 3, 246, 0.87);
+        transform: translateY(-5px);
+        transition: ease 0.3s;
+      }
+      .Links a i {
+        padding: 10px;
+      }
+      .Links span button {
+        color: rgba(81, 25, 250, 0.691);
+        background-color: white;
+        border: 1px solid rgba(63, 3, 246, 0.87);
+        padding: 0 10px 0 10px;
+        font-size: 20px;
+        border-radius: 50px;
+      }
+      .Links span button:hover {
+        background-color: rgba(63, 3, 246, 0.87);
+        color: white;
+        transition: ease 0.3s;
+      }
+      .Start2 {
+        display: flex;
+        justify-content: center;
+        flex-direction: column;
+        align-items: center;
+        margin-top: 150px;
+        text-align: center;
+      }
+      .Start2 h1 {
+        font-size: 65px;
+        color: rgba(33, 2, 126, 0.87);
+        max-width: 500px;
+      }
+      .Start2 h1 span {
+        color: rgba(63, 3, 246, 0.87);
+      }
+      .Start2 p {
+        max-width: 600px;
+        color: gray;
+        margin-top: 20px;
+      }
+      .Start2 .gridbuttons {
+        display: grid;
+        grid-template-columns: auto auto;
+        gap: 10px;
+        margin-top: 20px;
+      }
+      .Start2 .gridbuttons button {
+        padding: 10px;
+        padding-right: 30px;
+        padding-left: 30px;
+         padding-bottom: 15px;
+        text-align: center;
+         font-size: 20px; 
+        border-radius: 50px;
+      }
+      .Start2 .gridbuttons button i {
+        margin-right: 5px;
+      }
+      .Start2 .gridbuttons .b1 {
+        background-color: rgba(63, 3, 246, 0.87);
+        color: white;
+        border: none;
+      }
+      .Start2 .gridbuttons .b2 {
+        background-color: white;
+        border: 1px solid rgba(128, 128, 128, 0.305);
+      }
+      .Start2 .gridbuttons .b2 i {
+        color: rgba(63, 3, 246, 0.87);
+      }
+      .Start2 .gridbuttons .b1:hover {
+        background-color: white;
+        border-color: rgba(128, 128, 128, 0.305);
+        color: black;
+        transition: ease 0.3s;
+      }
+      .Start2 .gridbuttons .b2:hover {
+        background-color: gray;
+        border: none;
+        color: white;
+        transition: ease 0.3s;
+      }
+      .Start2 .gridbuttons .b2:hover i {
+        color: white;
+      }
+      hr {
+        margin-top: 250px;
+        border: 1px solid gray;
+        opacity: 0.1;
+      }
+      .titles {
+        text-align: center;
+        margin: 50px 0 50px 0;
+      }
+      .Everything {
+        margin-top: 100px;
+      }
+      .Everything .titles h2 {
+        font-size: 40px;
+        color: rgba(33, 2, 126, 0.87);
+        margin-bottom: 7px;
+      }
+      .Everything .titles p {
+        color: gray;
+        font-size: 20px;
+      }
+      .card-container {
+        display: grid;
+        grid-template-columns: auto auto auto;
+        background-color: white;
+        padding-bottom: 50px;
+      }
+      .card-container .card {
+        max-width: 400px;
+        background-color: rgba(245, 245, 245, 0.671);
+        margin: 50px 20px 5px 20px;
+        padding: 100px 0 100px 0;
+        text-align: center;
+        max-height: 350px;
+        border-radius: 30px;
+      }
+      .card-container .card:hover {
+        transform: scale(1.05);
+        cursor: pointer;
+        transition: ease-in-out 0.3s;
+      }
+      .card-container .card svg {
+        fill: rgba(63, 3, 246, 0.87);
+        stroke: white;
+        stroke-width: 2px;
+        margin-bottom: 30px;
+        margin-top: 10px;
+        width: 50px;
+        height: 50px;
+      }
+
+      .card-container .card h3 {
+        margin: 5px 0 10px 0;
+        text-align: center;
+        font-size: x-large;
+        font-family: Arial, Helvetica, sans-serif;
+      }
+      .card-container .card p {
+        padding: 10px;
+        margin-bottom: 5px;
+        text-align: center;
+        color: gray;
+        font-family: Arial, Helvetica, sans-serif;
+      }
+      .card-container .card button {
+        padding: 10px;
+        padding-right: 20px;
+        padding-left: 20px;
+        border-radius: 50px;
+        background-color: #4c4c4c;
+        color: white;
+        font-family: Arial, Helvetica, sans-serif;
+      }
+      .card-container .card button:hover {
+        background-color: black;
+        color: white;
+        transition: ease 0.3s;
+      }
+      
+     
+      .about {
+        /* padding: 0 150px 0 150px; */
+        margin-top: 50px;
+        margin-bottom: 20px;
+      }
+      .about-container {
+        padding: 30px;
+
+        display: flex;
+        justify-content: space-around;
+        background-color: rgba(0, 0, 255, 0.046);
+        border-radius: 50px;
+        text-align: center;
+      }
+
+      .about-container .about-content svg {
+        width: 40px;
+        height: 50px;
+        fill: rgba(63, 3, 246, 0.87);
+        stroke: blue;
+      }
+      .about-container .about-content h3 {
+        font-size: 30px;
+      }
+      .about-container .about-content p {
+        color: gray;
+        font-weight: bold;
+      }
+      .nospace {
+        border: 1px solid gray;
+        opacity: 0.1;
+        margin-top: 50px;
+        margin-bottom: 50px;
+      }
+      .users-titles {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 30px;
+      }
+      .users-titles svg {
+        width: 50px;
+        height: 30px;
+
+        fill: rgba(63, 3, 246, 0.87);
+        stroke: blue;
+        padding-right: 20px;
+      }
+      .users-titles h3 {
+        padding-bottom: 5px;
+      }
+      .gridmessages {
+        margin-top: 100px;
+        display: grid;
+        grid-template-columns: auto auto auto;
+        gap: 100px;
+        margin-bottom: 50px;
+      }
+      .gridmessages svg {
+        width: 30px;
+        opacity: 0.2;
+        fill: rgba(63, 3, 246, 0.87);
+        padding-bottom: 10px;
+      }
+      .gridmessages p {
+        margin-top: 5px;
+        font-size: 20px;
+        line-height: 1.2;
+        font-style: italic;
+        /* font-weight: bold; */
+        color: gray;
+      }
+      .flexuser {
+        margin-top: 50px;
+        display: flex;
+        gap: 10px;
+      }
+      .flexuser p {
+        font-weight: normal;
+        font-style: normal;
+        font-size: 15px;
+      }
+      .flexuser svg {
+        width: 40px;
+        opacity: 1;
+      }
+      .flexuser2 h4 {
+        font-size: 20px;
+      }
+      .flexuser2 p {
+        font-weight: 600;
+      }
+      .accelerate {
+        width: 100%;
+        background-color: rgba(63, 3, 246, 0.87);
+        text-align: center;
+        border-radius: 50px;
+        color: white;
+      }
+      .accelerate div {
+        padding: 100px;
+      }
+      .accelerate svg {
+        width: 50px;
+        fill: white;
+        stroke: white;
+        margin-bottom: 15px;
+      }
+      .accelerate h2 {
+        margin-bottom: 10px;
+        font-size: 35px;
+      }
+      .accelerate p {
+        margin-bottom: 30px;
+        font-weight: lighter;
+      }
+      .accelerate button {
+        padding: 10px;
+        padding-right: 30px;
+        padding-left: 30px;
+        font-size: 20px;
+        border-radius: 50px;
+        border: none;
+        color: rgba(63, 3, 246, 0.87);
+        font-weight: bold;
+        content: #8594;
+      }
+      .accelerate button span {
+        margin-right: 5px;
+      }
+      .accelerate button:hover {
+        background-color: rgba(63, 3, 246, 0.87);
+        color: white;
+        transition: ease-in-out 0.3s;
+      }
+      .footer {
+        background-color: rgba(19, 0, 75, 0.87);
+        padding-top: 50px;
+        padding-bottom: 40px;
+      }
+      .footer .linklogos {
+        display: flex;
+        justify-content: center;
+        gap:20px;
+
+      }
+      .footer .linklogos .logos{
+        width: 20px;
+        fill: white;
+        stroke: white;
+      }
+      .footer p{
+        text-align: center;
+        margin-top: 15px;
+        color: white;
+      }
+      @media screen and (max-width: 768px) {
+        .container {
+          padding: 0 20px;
+        }
+        .NavBar {
+          flex-direction: column;
+          align-items: flex-start;
+        }
+        .Links {
+          flex-direction: column;
+          align-items: flex-start;
+          padding: 0;
+          margin: 0;
+        }
+        .Links a {
+          padding: 10px 0;
+          font-size: 18px;
+        }
+        .Links span button {
+          margin-top: 10px;
+          font-size: 18px;
+          padding: 10px 20px;
+        }
+        .Start2 {
+          margin-top: 50px;
+        }
+        .Start2 h1 {
+          font-size: 40px;
+          max-width: 100%;
+        }
+        .Start2 p {
+          max-width: 100%;
+        }
+        .Start2 .gridbuttons {
+          grid-template-columns: 1fr;
+          gap: 15px;
+        }
+        .Start2 .gridbuttons button {
+          font-size: 18px;
+          padding: 15px 20px;
+        }
+        hr {
+          margin-top: 100px;
+        }
+        .Everything {
+          margin-top: 50px;
+        }
+        .Everything .titles h2 {
+          font-size: 30px;
+        }
+        .card-container {
+          grid-template-columns: 1fr;
+          gap: 20px;
+          padding-bottom: 20px;
+        }
+        .card-container .card {
+          margin: 20px 0;
+          padding: 50px 20px;
+          max-width: 100%;
+        }
+        .about-container {
+          flex-direction: column;
+          gap: 30px;
+          padding: 20px;
+        }
+        .about-container .about-content {
+          display: flex;
+          flex-direction: column;
+          align-items: center;
+        }
+        .nospace {
+          margin-top: 20px;
+          margin-bottom: 20px;
+        }
+        .users-titles {
+          font-size: 24px;
+        }
+        .users-titles svg {
+          width: 40px;
+          height: 24px;
+        }
+        .gridmessages {
+          grid-template-columns: 1fr;
+          gap: 50px;
+          margin-top: 50px;
+          margin-bottom: 20px;
+        }
+        .accelerate div {
+          padding: 50px 20px;
+        }
+        .accelerate h2 {
+          font-size: 28px;
+        }
+        .accelerate button {
+          font-size: 18px;
+          padding: 15px 25px;
+        }
+        .footer .linklogos {
+          gap: 15px;
+        }
+        .footer .linklogos .logos {
+          width: 25px;
+        }
+      }
+
+      @media screen and (min-width: 769px) and (max-width: 1024px) {
+        .container {
+          padding: 0 50px;
+        }
+        .card-container {
+          grid-template-columns: repeat(2, 1fr);
+        }
+        .gridmessages {
+          grid-template-columns: repeat(2, 1fr);
+          gap: 50px;
+        }
+        .about-container {
+          flex-wrap: wrap;
+          justify-content: space-around;
+        }
+        .Start2 h1 {
+          font-size: 50px;
+        }
+      }
